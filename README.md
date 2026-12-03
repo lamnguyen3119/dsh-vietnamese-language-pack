@@ -25,17 +25,19 @@ dsh plugin --profile tauri remove dsh-vietnamese-language-pack
 
 | DSH | Trạng thái |
 |---|---|
-| `>= 0.2.0-rc.2` | Mục tiêu chính; đã audit theo runtime Desktop 0.20 |
-| `0.1.x` | Dùng release 0.1.x của language pack; bản 0.2.0 này khóa theo API/runtime DSH 0.2 |
+| `>= 0.2.0-rc.2` | Mục tiêu chính; đã audit theo `@deepseek-ai/dsh-client-locale 0.2.0-rc.2` |
+| `0.1.x` | Dùng release 0.1.x của language pack; bản 0.2.x khoá theo API/runtime DSH 0.2 |
 
 ## Coverage
 
-Bản `0.2.0` được audit theo `@deepseek-ai/dsh-client-locale 0.2.0-rc.2`, commit upstream `639ed015397290b3745d163aafe02ffee4aa3f84`:
+Bản `0.2.1` được audit theo `@deepseek-ai/dsh-client-locale 0.2.0-rc.2`, commit upstream `639ed015397290b3745d163aafe02ffee4aa3f84`:
 
-- **58 namespace** giao diện.
-- **2.607 entry** runtime.
+- **60 namespace** giao diện (gồm 2 extension `betterSidebar`, `rewind`).
+- **3.150 entry** runtime.
 - **0 entry thiếu** trong snapshot đã audit.
 - **100% coverage** cho snapshot này.
+
+Kiểm lại bằng `npm test` (2 bộ) và `npm run verify` (in số namespace/entry/coverage, thoát mã lỗi nếu thiếu chuỗi).
 
 Plugin chỉ đăng ký locale `vi` và dictionary giao diện; không sửa core DSH, model, MCP, terminal, file, credential hay dữ liệu hội thoại. Khi upstream có key mới ngoài snapshot, DSH fallback sang English.
 

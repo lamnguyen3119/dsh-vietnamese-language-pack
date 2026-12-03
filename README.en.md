@@ -19,7 +19,7 @@ Restart DeepSeek Harness Desktop, then choose **Tiếng Việt** in Settings →
 
 Targets DeepSeek Harness `>= 0.2.0-rc.2`. For DSH 0.1.x, use the 0.1.x language-pack release.
 
-The `0.2.0` translation snapshot covers **58 namespaces / 2,607 runtime entries / 100% of the audited snapshot** at upstream commit `639ed015397290b3745d163aafe02ffee4aa3f84`.
+The `0.2.1` translation snapshot covers **60 namespaces / 3,150 runtime entries / 100% of the audited snapshot** at upstream commit `639ed015397290b3745d163aafe02ffee4aa3f84`.
 
 ## Security model
 
